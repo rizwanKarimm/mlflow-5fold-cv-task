@@ -28,9 +28,9 @@ RUN pip install --no-cache-dir \
     pytest==9.0.2
 
 # Copy project files into container
-COPY ../instruction.md ../task.toml ./
-COPY ../solution ./solution
-COPY ../tests ./tests
+COPY instruction.md task.toml ./
+COPY solution ./solution
+COPY tests ./tests
 
 # Create empty folders for outputs
 RUN mkdir -p workspace/output logs/verifier
