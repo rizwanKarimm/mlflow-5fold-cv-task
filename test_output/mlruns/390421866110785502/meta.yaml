@@ -1,0 +1,6 @@
+artifact_location: file:///workspace/workspace/mlruns/390421866110785502
+creation_time: 1766672004175
+experiment_id: '390421866110785502'
+last_update_time: 1766672004175
+lifecycle_stage: active
+name: mlflow_5fold_cv

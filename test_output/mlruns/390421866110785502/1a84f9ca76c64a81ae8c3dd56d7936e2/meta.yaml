@@ -1,0 +1,15 @@
+artifact_uri: file:///workspace/workspace/mlruns/390421866110785502/1a84f9ca76c64a81ae8c3dd56d7936e2/artifacts
+end_time: 1766672017173
+entry_point_name: ''
+experiment_id: '390421866110785502'
+lifecycle_stage: active
+run_id: 1a84f9ca76c64a81ae8c3dd56d7936e2
+run_name: fold_1
+run_uuid: 1a84f9ca76c64a81ae8c3dd56d7936e2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766672016393
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,15 @@
+artifact_uri: file:///workspace/workspace/mlruns/390421866110785502/41d33d5ff35844fa824d0f9b578a5648/artifacts
+end_time: 1766672019826
+entry_point_name: ''
+experiment_id: '390421866110785502'
+lifecycle_stage: active
+run_id: 41d33d5ff35844fa824d0f9b578a5648
+run_name: trial_2
+run_uuid: 41d33d5ff35844fa824d0f9b578a5648
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766672015375
+status: 3
+tags: []
+user_id: root

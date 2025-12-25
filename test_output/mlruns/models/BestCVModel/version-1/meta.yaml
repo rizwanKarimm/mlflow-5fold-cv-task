@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1766672029780
+current_stage: None
+description: null
+last_updated_timestamp: 1766672029780
+name: BestCVModel
+run_id: 0cb33a26406f4f69a7eccda4173ac334
+run_link: null
+source: file:///workspace/workspace/mlruns/390421866110785502/0cb33a26406f4f69a7eccda4173ac334/artifacts/best_model
+status: READY
+status_message: null
+storage_location: file:///workspace/workspace/mlruns/390421866110785502/0cb33a26406f4f69a7eccda4173ac334/artifacts/best_model
+user_id: null
+version: 1

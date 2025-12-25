@@ -1,0 +1,36 @@
+id = "mlflow_resumable_5fold_cv"
+title = "MLflow Resumable 5-Fold Cross-Validation CLI"
+difficulty = "hard"
+
+author = "Expert Contributor"
+license = "apache-2.0"
+
+description = """
+Resumable MLflow-based 5-fold cross-validation CLI
+with hyperparameter search and model registry support.
+"""
+
+tags = [
+  "mlflow",
+  "machine-learning",
+  "cli",
+  "cross-validation",
+  "automation"
+]
+
+timeout_secs = 1800
+
+[environment]
+dockerfile = "environment/Dockerfile"
+
+[expected_outputs]
+files = ["leaderboard.csv"]
+
+[constraints]
+no_root = true
+no_network = true
+non_interactive = true
+
+[verification]
+oracle_solution_required = true
+tests_required = true
